@@ -1,0 +1,21 @@
+#include <bits/stdc++.h>
+using namespace std;
+int main(){
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+    int t;
+    if(!(cin>>t)) return 0;
+    while(t--){
+        int n;
+        cin>>n;
+        set<int> s;
+        for(int i=0;i<n;i++){
+            int a;
+            cin>>a;
+            s.insert(a);
+        }
+        int b = s.size();
+        cout << (2*b - 1) << '\n';
+    }
+    return 0;
+}
